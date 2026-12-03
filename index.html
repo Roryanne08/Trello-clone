@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trello - Manage Everything</title>
+<link rel="preconnect" href="https://assets.ctfassets.net" crossorigin>
+<link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+<!-- NAVIGATION BAR -->
+<header id="top">
+    <nav class="navbar">
+        <a class="logo" href="./index.html#top" aria-label="Trello home"><span class="logo-mark" aria-hidden="true"><i></i><i></i></span><span>Trello</span></a>
+
+        <ul class="nav-links">
+            <li class="nav-item has-dropdown">
+                <a href="#features">Features</a>
+                <button class="nav-menu-toggle" type="button" aria-label="Open Features menu" aria-expanded="false" aria-controls="features-menu"><span></span></button>
+                <ul class="nav-dropdown" id="features-menu">
+                    <li><a href="#features" data-feature="inbox">Inbox</a></li>
+                    <li><a href="#features" data-feature="boards">Boards</a></li>
+                    <li><a href="#features" data-feature="planner">Planner</a></li>
+                </ul>
+            </li>
+            <li class="nav-item has-dropdown">
+                <a href="#solutions">Solutions</a>
+                <button class="nav-menu-toggle" type="button" aria-label="Open Solutions menu" aria-expanded="false" aria-controls="solutions-menu"><span></span></button>
+                <ul class="nav-dropdown" id="solutions-menu">
+                    <li><a href="#message">From message to action</a></li>
+                    <li><a href="#solutions">Work smarter</a></li>
+                    <li><a href="#testimonials">Customer stories</a></li>
+                </ul>
+            </li>
+            <li class="nav-item has-dropdown">
+                <a href="#signup">Plans</a>
+                <button class="nav-menu-toggle" type="button" aria-label="Open Plans menu" aria-expanded="false" aria-controls="plans-menu"><span></span></button>
+                <ul class="nav-dropdown" id="plans-menu">
+                    <li><a href="https://trello.com/pricing">Compare plans</a></li>
+                    <li><a href="#signup">Get started for free</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="https://trello.com/pricing">Pricing</a></li>
+            <li class="nav-item has-dropdown">
+                <a href="#companies">Resources</a>
+                <button class="nav-menu-toggle" type="button" aria-label="Open Resources menu" aria-expanded="false" aria-controls="resources-menu"><span></span></button>
+                <ul class="nav-dropdown" id="resources-menu">
+                    <li><a href="#features">Trello 101</a></li>
+                    <li><a href="#testimonials">Customer stories</a></li>
+                    <li><a href="#companies">Our community</a></li>
+                    <li><a href="./about.html">About Trello</a></li>
+                    <li><a href="./jobs.html">Jobs</a></li>
+                    <li><a href="./contact.html">Contact us</a></li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="nav-right">
+            <a href="#login">Log in</a>
+            <a href="#signup" class="blue-button">Get Trello for free</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    Accelerate your team's work with AI features now available for all Premium and Enterprise plans.
+    <a href="#">Learn more</a>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Capture, organize, and tackle your to-dos from anywhere.</h1>
+        <p>
+            Escape the clutter and chaos—keep your productivity with
+            Trello. Organize your work, manage tasks and collaborate
+            with your team.
+        </p>
+
+        <div class="signup-form">
+            <input type="email" placeholder="Email">
+            <button>Sign up - it's free!</button>
+        </div>
+
+        <p class="small-text">
+            By entering my email, I acknowledge the
+            <a href="#">Atlassian Privacy Policy</a>
+        </p>
+    </div>
+
+    <div class="hero-image">
+        <video autoplay muted loop playsinline>
+            <source src="https://videos.ctfassets.net/rz1oowkt5gyp/4AJBdHGUKUIDo7Po3f2kWJ/3923727607407f50f70ccf34ab3e9d90/updatedhero-mobile-final.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="intro" id="features">
+    <div class="intro-text">
+        <h2>TRELLO 101</h2>
+        <p>
+            Stay organized and efficient with Inbox, Boards, and Planner. Every
+            to-do, idea, or responsibility—no matter how small—finds its place,
+            keeping you at the top of your game.
+        </p>
+    </div>
+</section>
+
+<!-- FEATURE CAROUSEL -->
+<section class="feature-carousel" aria-label="Explore Trello features">
+    <div class="carousel-layout">
+        <div class="carousel-tabs" role="tablist" aria-label="Trello features">
+            <button class="carousel-tab active" id="feature-tab-inbox" type="button" role="tab" aria-selected="true" aria-controls="feature-slide-inbox">
+                <span>Inbox</span>
+                <span>When it’s on your mind, it goes in your Inbox. Capture your to-dos from anywhere, anytime.</span>
+            </button>
+            <button class="carousel-tab" id="feature-tab-boards" type="button" role="tab" aria-selected="false" aria-controls="feature-slide-boards" tabindex="-1">
+                <span>Boards</span>
+                <span>Your to-do list may be long, but it can be manageable! Keep tabs on everything from “to-dos to tackle” to “mission accomplished!”</span>
+            </button>
+            <button class="carousel-tab" id="feature-tab-planner" type="button" role="tab" aria-selected="false" aria-controls="feature-slide-planner" tabindex="-1">
+                <span>Planner</span>
+                <span>Drag, drop, get it done. Snap your top tasks into your calendar and make time for what truly matters.</span>
+            </button>
+        </div>
+        <div class="carousel-art">
+            <div class="carousel-dots" role="group" aria-label="Choose a feature">
+                <button class="carousel-dot active" type="button" aria-label="Show Inbox" aria-current="true"></button>
+                <button class="carousel-dot" type="button" aria-label="Show Boards" aria-current="false"></button>
+                <button class="carousel-dot" type="button" aria-label="Show Planner" aria-current="false"></button>
+            </div>
+            <div class="carousel-window">
+                <div class="carousel-track">
+                    <section class="carousel-slide" id="feature-slide-inbox" role="tabpanel" aria-labelledby="feature-tab-inbox">
+                        <img src="https://images.ctfassets.net/rz1oowkt5gyp/7lpUSxVqNRggpqzCNcnfo1/04cf35d0a0ef60e18c6575eb9a0374e4/inbox-slider.png?w=1140&amp;fm=webp" alt="Illustration of a team Trello board">
+                    </section>
+                    <section class="carousel-slide" id="feature-slide-boards" role="tabpanel" aria-labelledby="feature-tab-boards" aria-hidden="true" inert>
+                        <img src="https://images.ctfassets.net/rz1oowkt5gyp/w3lwhF5VUl2zPrQhoo6zi/87076ead73cad0973c907db1960bacfc/board-slider.png?w=1140&amp;fm=webp" alt="An illustration of a list on a Trello board">
+                    </section>
+                    <section class="carousel-slide" id="feature-slide-planner" role="tabpanel" aria-labelledby="feature-tab-planner" aria-hidden="true" inert>
+                        <img src="https://images.ctfassets.net/rz1oowkt5gyp/2CRH0gvg9NCw6tdLBHIBQy/eee39403406317dc1fc841bf3f685245/planner-slider.png?w=1140&amp;fm=webp" alt="An illustration of Trello Planner">
+                    </section>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MESSAGE SECTION -->
+<section class="blue-section" id="message">
+    <h2>From message to action</h2>
+    <p>
+        Quickly turn communication from your favorite apps into to-dos, keeping all your discussions and tasks organized in one place.
+    </p>
+
+    <div class="message-content">
+        <article class="message-feature-card">
+            <img src="https://images.ctfassets.net/rz1oowkt5gyp/2QvggeQ9nzUdaDnhJCSUwA/3ef97067e1aa3d0a5e6a04b5780fd751/email-todos.png?w=1110&amp;fm=webp" alt="Email transformed into an organized Trello Inbox task">
+            <div class="message-feature-copy">
+                <span class="message-feature-label"><span class="message-feature-icon email-icon" aria-hidden="true">✉</span> EMAIL MAGIC</span>
+                <p>Easily turn your emails into to-dos! Just forward them to your Trello Inbox, and they’ll be transformed by AI into organized to-dos with all the links you need.</p>
+            </div>
+        </article>
+
+        <article class="message-feature-card reverse-message-card">
+            <div class="message-feature-copy">
+                <span class="message-feature-label"><span class="message-feature-icon chat-icon" aria-hidden="true">▦</span> MESSAGE APP SORCERY</span>
+                <p>Need to follow up on a message from Slack or Google Chat? Send it directly to your Trello board! Your favorite app interface lets you save messages that appear in your Trello Inbox with AI-generated summaries and links.</p>
+            </div>
+            <img src="https://images.ctfassets.net/rz1oowkt5gyp/7Fk74Aq7bBWuJcf5ZTvYTX/3f6439459f8e7eecd46d3891f8783fe2/Slack_Google_Chat_to_Inbox__2x.png?w=1110&amp;fm=webp" alt="A team chat message turned into a Trello Inbox task">
+        </article>
+    </div>
+</section>
+
+<!-- WORK MANAGEMENT -->
+<section class="work-section" id="solutions">
+    <div class="work-section-inner">
+        <div class="work-intro">
+            <h2>Work smarter</h2>
+            <p>
+                Customize the way you organize with easy integrations, automation, and mirroring of your to-dos across multiple locations.
+            </p>
+        </div>
+
+        <div class="work-cards">
+            <article class="work-card">
+                <img class="work-icon" src="https://images.ctfassets.net/rz1oowkt5gyp/gMfkjoA3yWYG3kat3qjpW/1935c0e535bc27c820c13c1a1e02b4ed/Integration.svg" alt="" aria-hidden="true">
+                <div>
+                    <h3>Integrations</h3>
+                    <p>Connect the apps you are already using into your Trello workflow or add a Power-Up to fine-tune your specific needs.</p>
+                </div>
+                <a href="https://trello.com/integrations">Browse integrations</a>
+            </article>
+
+            <article class="work-card">
+                <img class="work-icon" src="https://images.ctfassets.net/rz1oowkt5gyp/7wxRW93hvb7858bMsK4LSs/336a6acc2c9a7a515a37bd895b98d4f6/Autodev.svg" alt="" aria-hidden="true">
+                <div>
+                    <h3>Automation</h3>
+                    <p>No-code automation is built into every Trello board. Focus on the work that matters most and let the robots do the rest.</p>
+                </div>
+                <a href="https://trello.com/butler-automation">Get to know Automation</a>
+            </article>
+
+            <article class="work-card">
+                <img class="work-icon" src="https://images.ctfassets.net/rz1oowkt5gyp/2QHMr8zhoP0jlvvXC8k2am/0f2a100621210cc76e0298bd07bbc0ca/Project_management.svg" alt="" aria-hidden="true">
+                <div>
+                    <h3>Card mirroring</h3>
+                    <p>View all your to-dos from multiple boards in one place. Mirror a card to keep track of work wherever you need it!</p>
+                </div>
+                <a href="https://trello.com/pricing">Compare plans</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials" aria-label="Trello customer stories">
+    <div class="testimonial-carousel">
+        <div class="testimonial-controls">
+            <div class="testimonial-dots" role="group" aria-label="Choose a customer story">
+                <button class="testimonial-dot active" type="button" aria-label="Show customer story 1" aria-current="true"></button>
+                <button class="testimonial-dot" type="button" aria-label="Show customer story 2" aria-current="false"></button>
+                <button class="testimonial-dot" type="button" aria-label="Show customer story 3" aria-current="false"></button>
+            </div>
+            <button class="testimonial-arrow previous" type="button" aria-label="Previous customer story"><span aria-hidden="true"></span></button>
+            <button class="testimonial-arrow next" type="button" aria-label="Next customer story"><span aria-hidden="true"></span></button>
+        </div>
+
+        <div class="testimonial-window">
+            <div class="testimonial-track">
+                <article class="testimonial-slide" aria-hidden="false">
+                    <div class="testimonial">
+                        <blockquote>
+                            “Trello is great for simplifying complex processes. As a manager, I can chunk processes down into bite-sized pieces for my team and delegate them out.”
+                        </blockquote>
+                        <div class="testimonial-attribution">
+                            <strong>Joy Rosenberger</strong>
+                            <span>Global Leadership Director</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <p><strong>75%</strong> of organizations report that Trello delivers value to their business within 30 days.</p>
+                        <small>Trello TechValidate Survey</small>
+                    </div>
+                </article>
+
+                <article class="testimonial-slide" aria-hidden="true" inert>
+                    <div class="testimonial">
+                        <blockquote>
+                            “Whether someone is in the office, working from home, or on-site with a client, everyone can share context and information through Trello.”
+                        </blockquote>
+                        <div class="testimonial-attribution">
+                            <strong>Customer Feedback</strong>
+                            <span>Trello User</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <p><strong>81%</strong> of customers chose Trello for its ease of use.</p>
+                        <small>Customer survey</small>
+                    </div>
+                </article>
+
+                <article class="testimonial-slide" aria-hidden="true" inert>
+                    <div class="testimonial">
+                        <blockquote>
+                            “We used Trello to provide clarity on steps, requirements, and procedures. It was exceptional for communicating with teams.”
+                        </blockquote>
+                        <div class="testimonial-attribution">
+                            <strong>Development Team</strong>
+                            <span>Customer Review</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <p><strong>74%</strong> of customers say Trello has improved communication with their co-workers and teams.</p>
+                        <small>Customer survey</small>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COMPANIES -->
+<section class="companies" id="companies">
+    <h3>Join a community of millions globally who are using Trello to get more done.</h3>
+    <div class="company-logos">
+        <span>VISA</span>
+        <span>coinbase</span>
+        <span>JPMorgan</span>
+        <span>ZOOM</span>
+        <span>GRAND HYATT</span>
+    </div>
+</section>
+
+<!-- SIGN UP -->
+<section class="signup-section" id="signup">
+    <h2>Get started with Trello today</h2>
+    <div class="signup-form">
+        <input type="email" placeholder="Email">
+        <button>Sign up - it's free!</button>
+    </div>
+    <p>
+        By entering my email, I acknowledge the
+        <a href="#">Atlassian Privacy Policy</a>
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a class="footer-logo" href="#top" aria-label="Trello home">
+                <span class="footer-atlassian">ATLASSIAN</span>
+                <span class="footer-logo-name"><span class="logo-mark" aria-hidden="true"><i></i><i></i></span>Trello</span>
+            </a>
+            <a class="footer-login" href="#login">Log In</a>
+        </div>
+
+        <nav class="footer-columns" aria-label="Footer">
+            <a class="footer-link-card" href="./about.html">
+                <span>About Trello</span>
+                <small>What’s behind the boards.</small>
+            </a>
+            <a class="footer-link-card" href="./apps.html">
+                <span>Apps</span>
+                <small>Download Trello for your desktop or mobile device.</small>
+            </a>
+            <a class="footer-link-card" href="./jobs.html">
+                <span>Jobs</span>
+                <small>Explore opportunities at Atlassian.</small>
+            </a>
+            <a class="footer-link-card" href="./contact.html">
+                <span>Contact us</span>
+                <small>Need anything? Get in touch and we can help.</small>
+            </a>
+        </nav>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-legal">
+            <button class="footer-language" type="button" aria-label="Select language">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg>
+                <span>English</span>
+                <span class="footer-chevron" aria-hidden="true"></span>
+            </button>
+            <a href="https://www.atlassian.com/legal/privacy-policy">Privacy Policy</a>
+            <a href="https://www.atlassian.com/legal/cloud-terms-of-service">Terms</a>
+            <span>Copyright © 2026 Atlassian</span>
+        </div>
+        <nav class="footer-socials" aria-label="Social media">
+            <a href="https://www.instagram.com/trelloapp/" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="social-dot" cx="17.5" cy="6.8" r="1"></circle></svg>
+            </a>
+            <a href="https://www.facebook.com/trelloapp/" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.8l.4-3h-3.2V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/atlassian/" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM5 10h3v9H5zm5 0h2.9v1.2h.1c.4-.7 1.3-1.5 2.7-1.5 2.9 0 3.4 1.9 3.4 4.2V19h-3v-4.5c0-1.1 0-2.5-1.5-2.5s-1.7 1.2-1.7 2.4V19h-3z"></path></svg>
+            </a>
+            <a href="https://twitter.com/trello" aria-label="X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 3H22l-6.8 7.8L23.2 21h-6.3L12 14.8 6.6 21H3.5l7.3-8.4L2.8 3h6.5l4.4 5.8zm-1.1 16h1.7L8.3 4.9H6.5z"></path></svg>
+            </a>
+            <a href="https://www.youtube.com/channel/UCRcOkXoOrU6sN1yCz20VmQw" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.2a2.8 2.8 0 0 0-2-2C17.3 4.7 12 4.7 12 4.7s-5.3 0-7 .5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2.5 12a29 29 0 0 0 .5 4.8 2.8 2.8 0 0 0 2 2c1.7.5 7 .5 7 .5s5.3 0 7-.5a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .5-4.8 29 29 0 0 0-.5-4.8ZM10 15.5v-7l6 3.5z"></path></svg>
+            </a>
+        </nav>
+    </div>
+</footer>
+
+<script>
+    const navMenuToggles = Array.from(document.querySelectorAll(".nav-menu-toggle"));
+
+    function closeNavMenus(except) {
+        navMenuToggles.forEach(toggle => {
+            if (toggle !== except) {
+                toggle.closest(".has-dropdown").classList.remove("open");
+                toggle.setAttribute("aria-expanded", "false");
+            }
+        });
+    }
+
+    navMenuToggles.forEach(toggle => {
+        toggle.addEventListener("click", () => {
+            const isOpen = toggle.getAttribute("aria-expanded") === "true";
+            closeNavMenus(toggle);
+            toggle.closest(".has-dropdown").classList.toggle("open", !isOpen);
+            toggle.setAttribute("aria-expanded", String(!isOpen));
+        });
+    });
+
+    document.addEventListener("click", event => {
+        if (!event.target.closest(".nav-links")) {
+            closeNavMenus();
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            const openToggle = navMenuToggles.find(toggle => toggle.getAttribute("aria-expanded") === "true");
+            closeNavMenus();
+            openToggle?.focus();
+        }
+    });
+
+    document.querySelectorAll(".nav-links > .nav-item > a, .nav-dropdown a").forEach(link => {
+        link.addEventListener("click", () => closeNavMenus());
+    });
+
+    document.querySelectorAll(".nav-dropdown a[data-feature]").forEach(link => {
+        link.addEventListener("click", () => {
+            const tab = document.querySelector(`#feature-tab-${link.dataset.feature}`);
+            if (tab) {
+                tab.click();
+            }
+        });
+    });
+
+    const carousel = document.querySelector(".feature-carousel");
+    const track = carousel.querySelector(".carousel-track");
+    const tabs = Array.from(carousel.querySelectorAll(".carousel-tab"));
+    const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
+    const dots = Array.from(carousel.querySelectorAll(".carousel-dot"));
+    let activeSlide = 0;
+
+    function showSlide(index) {
+        activeSlide = (index + slides.length) % slides.length;
+        track.style.transform = `translateX(-${activeSlide * 100}%)`;
+
+        tabs.forEach((tab, tabIndex) => {
+            const isActive = tabIndex === activeSlide;
+            tab.classList.toggle("active", isActive);
+            tab.setAttribute("aria-selected", String(isActive));
+            tab.tabIndex = isActive ? 0 : -1;
+            slides[tabIndex].setAttribute("aria-hidden", String(!isActive));
+            slides[tabIndex].inert = !isActive;
+        });
+
+        dots.forEach((dot, dotIndex) => {
+            const isActive = dotIndex === activeSlide;
+            dot.classList.toggle("active", isActive);
+            dot.setAttribute("aria-current", String(isActive));
+        });
+    }
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => showSlide(index));
+        tab.addEventListener("keydown", event => {
+            if (event.key === "ArrowRight") {
+                event.preventDefault();
+                showSlide(activeSlide + 1);
+                tabs[activeSlide].focus();
+            } else if (event.key === "ArrowLeft") {
+                event.preventDefault();
+                showSlide(activeSlide - 1);
+                tabs[activeSlide].focus();
+            }
+        });
+    });
+
+    dots.forEach((dot, index) => {
+        dot.addEventListener("click", () => showSlide(index));
+    });
+
+    const testimonialCarousel = document.querySelector(".testimonial-carousel");
+    const testimonialTrack = testimonialCarousel.querySelector(".testimonial-track");
+    const testimonialSlides = Array.from(testimonialCarousel.querySelectorAll(".testimonial-slide"));
+    const testimonialDots = Array.from(testimonialCarousel.querySelectorAll(".testimonial-dot"));
+    const testimonialArrows = testimonialCarousel.querySelectorAll(".testimonial-arrow");
+    let activeTestimonial = 0;
+
+    function showTestimonial(index) {
+        activeTestimonial = (index + testimonialSlides.length) % testimonialSlides.length;
+        testimonialTrack.style.transform = `translateX(-${activeTestimonial * 100}%)`;
+
+        testimonialSlides.forEach((slide, slideIndex) => {
+            const isActive = slideIndex === activeTestimonial;
+            slide.setAttribute("aria-hidden", String(!isActive));
+            slide.inert = !isActive;
+        });
+
+        testimonialDots.forEach((dot, dotIndex) => {
+            const isActive = dotIndex === activeTestimonial;
+            dot.classList.toggle("active", isActive);
+            dot.setAttribute("aria-current", String(isActive));
+        });
+    }
+
+    testimonialDots.forEach((dot, index) => {
+        dot.addEventListener("click", () => showTestimonial(index));
+    });
+
+    testimonialArrows[0].addEventListener("click", () => showTestimonial(activeTestimonial - 1));
+    testimonialArrows[1].addEventListener("click", () => showTestimonial(activeTestimonial + 1));
+</script>
+
+</body>
+</html>

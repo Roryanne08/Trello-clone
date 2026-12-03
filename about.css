@@ -1,0 +1,362 @@
+.about-page .hero {
+    min-height: 306px;
+    height: auto;
+    max-height: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 64px 24px;
+    background: #0079bf;
+    color: #fff;
+    text-align: center;
+}
+
+.about-page .hero h1 {
+    margin: 0;
+    font-family: "Charlie Display", Arial, Helvetica, sans-serif;
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 60px;
+}
+
+.about-page .hero p {
+    font-size: 30px;
+    line-height: 40px;
+}
+
+.about-page .intro {
+    padding: 112px 24px;
+    background: #deebff;
+    text-align: center;
+}
+
+.about-page .intro h2 {
+    max-width: 760px;
+    margin: 0 auto 24px;
+    color: #091e42;
+    font-family: "Charlie Display", Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 48px;
+}
+
+.about-page .intro p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #172b4d;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.about-page .history {
+    max-width: 910px;
+    margin: 0 auto;
+    padding: 76px 32px;
+}
+
+.about-page .history h2,
+.about-page .press h2 {
+    margin: 0 0 24px;
+    color: #091e42;
+    font-family: "Charlie Display", Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 48px;
+}
+
+.about-page .history ul {
+    padding-left: 24px;
+}
+
+.about-page .history li {
+    margin-bottom: 16px;
+    color: #172b4d;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.about-page .history a,
+.about-page .contact a {
+    color: #0c66e4;
+    text-decoration: underline;
+}
+
+.about-page .companies {
+    padding: 72px 24px;
+    background: #0079bf;
+    color: #fff;
+    text-align: center;
+}
+
+.about-page .companies > p {
+    max-width: 850px;
+    margin: 0 auto 42px;
+    font-family: "Charlie Display", Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 40px;
+}
+
+.about-page .company-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 34px 64px;
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.about-page .company-logos span {
+    color: #fff;
+    font-family: "Charlie Text", Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.about-page .company-logos .coinbase {
+    font-size: 29px;
+}
+
+.about-page .company-logos .john {
+    font-size: 16px;
+}
+
+.about-page .company-logos .hyatt {
+    font-size: 17px;
+    letter-spacing: 4px;
+}
+
+.about-page .company-logos .google {
+    font-weight: 700;
+}
+
+.about-page .company-logos .visa {
+    font-style: italic;
+}
+
+.about-page .company-logos .zoom {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.about-page .press {
+    max-width: 910px;
+    margin: 0 auto;
+    padding: 76px 32px;
+    text-align: center;
+}
+
+.about-page .press-item {
+    margin-bottom: 48px;
+}
+
+.about-page .press-item p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #172b4d;
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.about-page .press-item h1 {
+    margin: 18px 0 0;
+    font-family: Georgia, serif;
+    line-height: 1.1;
+}
+
+.about-page .wired {
+    color: #091e42;
+    font-size: 42px;
+    letter-spacing: 5px;
+}
+
+.about-page .wall-street {
+    color: #333;
+    font-size: 24px;
+}
+
+.about-page .techcrunch {
+    color: #008b35;
+    font-size: 32px;
+}
+
+.about-page .forbes {
+    color: #172b4d;
+    font-size: 42px;
+}
+
+.about-page .contact {
+    padding: 64px 24px;
+    background: #deebff;
+    text-align: center;
+}
+
+.about-page .contact p {
+    margin: 0 auto 16px;
+    color: #172b4d;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.about-page .contact p:last-child {
+    margin-bottom: 0;
+}
+
+.about-page .footer {
+    padding: 36px max(24px, calc((100% - 1140px) / 2)) 24px;
+    background: #172b4d;
+    color: #fff;
+}
+
+.about-page .footer-top {
+    display: grid;
+    grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    padding-bottom: 32px;
+}
+
+.about-page .footer-brand h2 {
+    margin: 0 0 14px;
+    font-family: "Charlie Display", Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.about-page .footer-brand a,
+.about-page .footer-column p {
+    color: #dfe1e6;
+    font-size: 14px;
+    line-height: 22px;
+    text-decoration: none;
+}
+
+.about-page .footer-column h3 {
+    margin: 0 0 10px;
+    font-family: "Charlie Display", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.about-page .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 20px;
+    border-top: 1px solid #42526e;
+    color: #dfe1e6;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.about-page .footer-bottom a {
+    margin: 0 8px;
+    color: #dfe1e6;
+    text-decoration: none;
+}
+
+.about-page .footer-bottom a:hover,
+.about-page .footer-brand a:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 850px) {
+    .about-page .history,
+    .about-page .press {
+        padding: 60px 24px;
+    }
+
+    .about-page .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-page .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about-page .hero {
+        min-height: 324px;
+        padding: 72px 24px;
+    }
+
+    .about-page .hero h1 {
+        font-size: 40px;
+        line-height: 48px;
+    }
+
+    .about-page .hero p {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .about-page .intro {
+        padding: 72px 24px;
+    }
+
+    .about-page .intro h2,
+    .about-page .history h2,
+    .about-page .press h2 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .about-page .intro p,
+    .about-page .history li {
+        font-size: 16px;
+        line-height: 25px;
+    }
+
+    .about-page .history,
+    .about-page .press {
+        padding: 52px 24px;
+    }
+
+    .about-page .companies {
+        padding: 56px 24px;
+    }
+
+    .about-page .companies > p {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .about-page .company-logos {
+        gap: 24px 32px;
+    }
+
+    .about-page .company-logos span {
+        font-size: 20px;
+    }
+
+    .about-page .press-item p {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .about-page .contact {
+        padding: 48px 24px;
+    }
+
+    .about-page .footer {
+        padding: 32px 24px 20px;
+    }
+
+    .about-page .footer-top {
+        gap: 22px 16px;
+    }
+
+    .about-page .footer-column h3 {
+        font-size: 15px;
+    }
+
+    .about-page .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

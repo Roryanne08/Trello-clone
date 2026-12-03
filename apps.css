@@ -1,0 +1,450 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PLATFORMS SECTION */
+.platforms {
+    min-height: 400px;
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+.platforms h1 {
+    font-size: 28px;
+    margin-bottom: 50px;
+}
+
+.platform-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.platform {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.platform h2 {
+    font-size: 22px;
+    margin: 8px 0 5px;
+}
+
+/* WEB ILLUSTRATION */
+.web-device {
+    width: 100px;
+    height: 65px;
+    background-color: #dcecff;
+    border: 2px solid #9dc9f7;
+    margin-top: 5px;
+    padding: 5px;
+}
+
+.device-top {
+    height: 8px;
+    background-color: #a8c9ed;
+    margin-bottom: 5px;
+}
+
+.device-content {
+    display: flex;
+    gap: 4px;
+    height: 38px;
+}
+
+.device-content div {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #8db9e7;
+}
+
+/* MOBILE ILLUSTRATION */
+.mobile-images {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.phone {
+    width: 15px;
+    height: 45px;
+    border: 2px solid #1684d8;
+    border-radius: 3px;
+    padding: 3px;
+    background-color: #cceaff;
+}
+
+.phone-screen {
+    height: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 3px 1px;
+}
+
+.phone-screen span {
+    height: 7px;
+    background-color: #8cc8f2;
+}
+
+.small-screen {
+    width: 34px;
+    height: 50px;
+    background-color: #dcecff;
+    border: 2px solid #9dc9f7;
+    padding: 5px 3px;
+}
+
+.small-screen div {
+    height: 9px;
+    margin-bottom: 3px;
+    background-color: white;
+    border: 1px solid #9dc9f7;
+}
+
+/* DESKTOP ILLUSTRATION */
+.desktop-device {
+    width: 95px;
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+}
+
+.desktop-screen {
+    width: 90px;
+    height: 53px;
+    border: 3px solid #1684d8;
+    background-color: #dcecff;
+    padding: 4px;
+}
+
+.screen-top {
+    height: 7px;
+    background-color: #8db9e7;
+    margin-bottom: 4px;
+}
+
+.screen-columns {
+    display: flex;
+    gap: 3px;
+}
+
+.screen-columns span {
+    flex: 1;
+    height: 29px;
+    background-color: white;
+    border: 1px solid #8db9e7;
+}
+
+.desktop-stand {
+    width: 18px;
+    height: 9px;
+    background-color: #a6b8ca;
+}
+
+.desktop-base {
+    width: 35px;
+    height: 4px;
+    background-color: #7d91a8;
+}
+
+/* LINKS AND DOWNLOAD BUTTONS */
+.outline-button {
+    text-decoration: none;
+    color: #17406d;
+    border: 1px solid #9ab5d1;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+.store-button {
+    width: 105px;
+    height: 33px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+    color: white;
+}
+
+.store-button small {
+    display: block;
+    font-size: 7px;
+}
+
+.store-button strong {
+    display: block;
+    font-size: 12px;
+}
+
+.apple {
+    background-color: black;
+    flex-direction: column;
+}
+
+.google-play {
+    background-color: black;
+    gap: 5px;
+}
+
+.google-play span {
+    color: #26c5e8;
+    font-size: 19px;
+}
+
+.microsoft {
+    background-color: black;
+    gap: 5px;
+}
+
+.microsoft span {
+    color: #22a6e8;
+    font-size: 19px;
+}
+
+/* BROWSER SECTION */
+.browsers {
+    min-height: 290px;
+    text-align: center;
+    padding: 30px 20px 55px;
+}
+
+.browsers h2 {
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+.browser-container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.browser {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.browser h3 {
+    font-size: 16px;
+    margin-top: 8px;
+    margin-bottom: 7px;
+}
+
+.browser p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.download-button {
+    text-decoration: none;
+    color: #17406d;
+    border: 1px solid #a8b8ca;
+    border-radius: 3px;
+    padding: 6px 13px;
+    font-size: 12px;
+}
+
+.download-button:hover,
+.outline-button:hover {
+    background-color: #eaf2ff;
+}
+
+/* BROWSER ICONS */
+.browser-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* CHROME */
+.chrome {
+    background: conic-gradient(
+        #e94235 0deg 120deg,
+        #fbbc05 120deg 240deg,
+        #34a853 240deg 360deg
+    );
+}
+
+.chrome div {
+    width: 18px;
+    height: 18px;
+    background-color: #4285f4;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+/* FIREFOX */
+.firefox {
+    background: radial-gradient(circle at 60% 65%, #5528b8, #ff7a00 55%, #ffd34f);
+}
+
+.firefox div {
+    width: 22px;
+    height: 22px;
+    border: 5px solid #ffcc45;
+    border-radius: 50%;
+    border-left-color: #6c35c9;
+}
+
+/* EDGE */
+.edge {
+    background: conic-gradient(
+        #17b9a5,
+        #1686e8,
+        #16b9a2,
+        #17b9a5
+    );
+}
+
+.edge div {
+    width: 23px;
+    height: 13px;
+    background-color: white;
+    border-radius: 0 0 15px 15px;
+}
+
+/* SAFARI */
+.safari {
+    background: radial-gradient(circle, #eafaff, #1689df);
+    border: 2px solid #c4e6f8;
+}
+
+.safari div {
+    width: 3px;
+    height: 27px;
+    background-color: #ed3434;
+    transform: rotate(35deg);
+    border: 1px solid white;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #172b4d;
+    color: white;
+    padding: 30px 35px 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    min-width: 140px;
+}
+
+.footer-logo small {
+    display: block;
+    font-size: 8px;
+    margin-left: 27px;
+    letter-spacing: 1px;
+}
+
+.footer-logo h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.footer-logo h2 span {
+    color: white;
+}
+
+.footer-logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+.footer-column {
+    width: 150px;
+}
+
+.footer-column h3 {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-column p {
+    font-size: 11px;
+    line-height: 1.5;
+    color: #dfe1e6;
+}
+
+.footer-bottom {
+    border-top: 1px solid #42526e;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 11px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #dfe1e6;
+    text-decoration: none;
+}
+
+.socials {
+    font-size: 17px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .platform-container {
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+
+    .platforms h1 {
+        font-size: 23px;
+    }
+
+    .browser-container {
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+
+    .footer-content {
+        flex-wrap: wrap;
+    }
+
+    .footer-column {
+        width: 40%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
