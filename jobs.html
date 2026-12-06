@@ -12,7 +12,7 @@
 <body>
     <header id="top">
         <nav class="navbar" aria-label="Main navigation">
-            <a class="logo" href="./index.html#top" aria-label="Trello home"><span class="logo-mark" aria-hidden="true"><i></i><i></i></span><span>Trello</span></a>
+            <a class="logo" href="./index.html#top" aria-label="Atlassian Trello home"><span class="trello-wordmark-icon" aria-hidden="true"></span><span class="logo-wordmark"><span class="logo-atlassian">ATLASSIAN</span><span class="logo-name">Trello</span></span></a>
 
             <ul class="nav-links">
                 <li class="nav-item has-dropdown">
@@ -61,14 +61,48 @@
             </div>
         </nav>
 
-        <nav class="careers-nav" aria-label="Jobs page">
-            <a class="careers-home" href="#top">Jobs</a>
-            <a href="#opportunities">Browse jobs</a>
-            <a href="#teams">Our teams</a>
-            <a href="#early-careers">Early careers</a>
-            <a href="#team-anywhere">Team experience</a>
-            <a href="#candidate-resources">Candidate resources</a>
+        <nav class="careers-nav" aria-label="Careers navigation">
+            <a class="careers-home" href="#top">Careers</a>
+            <a href="#opportunities">Browse Jobs</a>
+            <div class="careers-nav-item has-dropdown">
+                <button class="careers-nav-trigger" type="button" aria-expanded="false" aria-controls="careers-teams-menu">
+                    Our Teams<span class="careers-nav-chevron" aria-hidden="true"></span>
+                </button>
+                <ul class="careers-dropdown-menu" id="careers-teams-menu">
+                    <li><a href="https://www.atlassian.com/company/careers/engineering">Engineering</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/engineering/ai">AI and Machine Learning</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/sales">Sales</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/design">Design</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/teams">All Teams</a></li>
+                </ul>
+            </div>
+            <a href="#early-careers">Early Careers</a>
+            <div class="careers-nav-item has-dropdown">
+                <button class="careers-nav-trigger" type="button" aria-expanded="false" aria-controls="careers-experience-menu">
+                    Team Experience<span class="careers-nav-chevron" aria-hidden="true"></span>
+                </button>
+                <ul class="careers-dropdown-menu" id="careers-experience-menu">
+                    <li><a href="https://www.atlassian.com/company/careers/teamanywhere">Team Anywhere</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/team-everyone">Team Everyone</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/employee-awards">Employee Awards</a></li>
+                </ul>
+            </div>
+            <div class="careers-nav-item has-dropdown">
+                <button class="careers-nav-trigger" type="button" aria-expanded="false" aria-controls="careers-resources-menu">
+                    Candidate Resources<span class="careers-nav-chevron" aria-hidden="true"></span>
+                </button>
+                <ul class="careers-dropdown-menu" id="careers-resources-menu">
+                    <li><a href="https://www.atlassian.com/company/careers/resources">Candidate Resources Hub</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/resources/applying">Tips for Applying</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/resources/interviewing">Interviewing</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/resources/career-growth">Career Growth</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/resources/perk-and-benefits">Benefits and Perks</a></li>
+                    <li><a href="https://www.atlassian.com/atlassian-talent-community/talentcommunity/form">Talent Community</a></li>
+                    <li><a href="https://www.atlassian.com/company/careers/resources/awards">Awards</a></li>
+                </ul>
+            </div>
         </nav>
+        <button class="careers-menu-backdrop" type="button" aria-label="Close careers menu" tabindex="-1" hidden></button>
     </header>
 
     <main>
@@ -346,6 +380,8 @@
     </footer>
     <script>
         const navMenuToggles = Array.from(document.querySelectorAll(".nav-menu-toggle"));
+        const careersMenuItems = Array.from(document.querySelectorAll(".careers-nav-item.has-dropdown"));
+        const careersMenuBackdrop = document.querySelector(".careers-menu-backdrop");
 
         function closeNavMenus(except) {
             navMenuToggles.forEach(toggle => {
@@ -355,6 +391,45 @@
                 }
             });
         }
+
+        function closeCareersMenus(except) {
+            careersMenuItems.forEach(item => {
+                if (item !== except) {
+                    item.classList.remove("open");
+                    item.querySelector(".careers-nav-trigger").setAttribute("aria-expanded", "false");
+                }
+            });
+            careersMenuBackdrop.hidden = !careersMenuItems.some(item => item.classList.contains("open"));
+        }
+
+        careersMenuItems.forEach(item => {
+            const trigger = item.querySelector(".careers-nav-trigger");
+
+            trigger.addEventListener("click", () => {
+                const isOpen = trigger.getAttribute("aria-expanded") === "true";
+                closeCareersMenus(item);
+                item.classList.toggle("open", !isOpen);
+                trigger.setAttribute("aria-expanded", String(!isOpen));
+                careersMenuBackdrop.hidden = isOpen;
+            });
+
+            item.addEventListener("focusout", event => {
+                if (!item.contains(event.relatedTarget)) {
+                    closeCareersMenus();
+                }
+            });
+
+            item.querySelectorAll(".careers-dropdown-menu a").forEach(link => {
+                link.addEventListener("click", () => closeCareersMenus());
+            });
+        });
+
+        careersMenuBackdrop.addEventListener("click", () => closeCareersMenus());
+        document.addEventListener("click", event => {
+            if (!event.target.closest(".careers-nav")) {
+                closeCareersMenus();
+            }
+        });
 
         navMenuToggles.forEach(toggle => {
             toggle.addEventListener("click", () => {
@@ -374,8 +449,10 @@
         document.addEventListener("keydown", event => {
             if (event.key === "Escape") {
                 const openToggle = navMenuToggles.find(toggle => toggle.getAttribute("aria-expanded") === "true");
+                const openCareersTrigger = document.querySelector(".careers-nav-item.open .careers-nav-trigger");
                 closeNavMenus();
-                openToggle?.focus();
+                closeCareersMenus();
+                (openToggle || openCareersTrigger)?.focus();
             }
         });
 

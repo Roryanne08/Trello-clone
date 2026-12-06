@@ -92,10 +92,16 @@ input {
 
 /* NAVIGATION */
 
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
 .navbar {
     display: flex;
     align-items: center;
-    height: 68px;
+    height: 60px;
     padding: 0 0 0 38px;
     background: white;
 }
@@ -103,31 +109,76 @@ input {
 .logo {
     display: flex;
     align-items: center;
-    gap: 7px;
-    font-family: "Charlie Display", Arial, sans-serif;
-    font-size: 25px;
-    font-weight: 700;
-    font-style: italic;
-    color: #0c66e4;
+    gap: 8px;
     text-decoration: none;
 }
 
-.logo-mark {
-    display: grid;
-    grid-template-columns: 8px 8px;
-    gap: 3px;
-    width: 20px;
-    height: 20px;
-    padding: 3px;
-    border-radius: 3px;
-    background: #0c66e4;
+.logo-wordmark {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #253858;
 }
 
-.logo-mark i {
+.logo-atlassian {
+    font-family: "Charlie Text", Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 12px;
+    letter-spacing: .9px;
+    color: #0c66e4;
+}
+
+.logo-name {
+    font-family: "Charlie Display", Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 30px;
+}
+
+.trello-wordmark-icon {
+    position: relative;
     display: block;
-    height: 14px;
-    border-radius: 1px;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: linear-gradient(180deg, #2684ff, #0052cc);
+}
+
+.trello-wordmark-icon::before,
+.trello-wordmark-icon::after {
+    position: absolute;
+    top: 22%;
+    width: 21%;
+    border-radius: 2px;
     background: white;
+    content: "";
+}
+
+.trello-wordmark-icon::before {
+    left: 23%;
+    height: 57%;
+}
+
+.trello-wordmark-icon::after {
+    left: 62%;
+    height: 32%;
+}
+
+.trello-logo-icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.footer-trello-icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
 }
 
 .nav-links {
@@ -247,7 +298,7 @@ input {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 68px;
+    height: 60px;
     min-width: 230px;
     padding: 0 24px;
     border-radius: 0;
@@ -262,7 +313,7 @@ input {
 /* ANNOUNCEMENT */
 
 .announcement {
-    height: 48px;
+    height: 84px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -280,20 +331,19 @@ input {
 /* HERO */
 
 .hero {
-   min-height: 520px;
-   height: calc(100vh - 116px);
-   max-height: 700px;
-   padding: 60px 9% 0;
+   height: 809px;
+   padding: 0 0 0 max(16px, calc((100% - 1140px) / 2));
    display: grid;
-   grid-template-columns: 48% 52%;
+   grid-template-columns: 570px 665px;
    align-items: start;
    background: #f4f5f7;
-   overflow: hidden;
 }
 
 .hero-content {
-   width: 100%;
-   padding-top: 88px;
+   width: 570px;
+   height: calc(100% - 70px);
+   margin: 35px 0;
+   padding: 80px 16px;
 }
 
 .hero-content h1 {
@@ -347,6 +397,32 @@ input {
     color: #0866ff;
 }
 
+.watch-video {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #0866ff;
+    font-size: 14px;
+    line-height: 20px;
+    text-decoration: none;
+}
+
+.watch-video:hover span {
+    text-decoration: underline;
+}
+
+.watch-video svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+    stroke: currentColor;
+    stroke-width: 1;
+}
+
+.watch-video svg circle {
+    fill: none;
+}
+
 .signup-section a {
     text-decoration: none;
 }
@@ -354,21 +430,21 @@ input {
 /* HERO GRAPHIC */
 
 .hero-image {
-   width: 100%;
-   height: 620px;
+   width: 665px;
+   height: 809px;
     display: flex;
    align-items: flex-start;
-   justify-content: flex-end;
+   justify-content: flex-start;
     position: relative;
-   overflow: hidden;
+   padding: 128px 16px 0;
 }
 
 .hero-image video {
    display: block;
    width: 100%;
    height: auto;
-   max-height: 620px;
-   object-fit: cover;
+   max-height: none;
+   object-fit: contain;
    object-position: top;
 }
 
@@ -427,20 +503,20 @@ input {
 /* INTRO */
 
 .intro {
-    padding: 24px max(16px, calc((100% - 1140px) / 2 + 16px)) 88px;
-    background: #f4f5f7;
+    padding: 32px max(16px, calc((100% - 1140px) / 2 + 16px)) 88px;
+    background: white;
 }
 
 .intro-text {
-    max-width: 640px;
+    max-width: 633px;
 }
 
 .intro h2 {
     color: #172b4d;
     font-size: 12px;
-    line-height: 17px;
+    line-height: 1px;
     letter-spacing: .3px;
-    margin-bottom: 8px;
+    margin-bottom: 16px;
     font-weight: 600;
 }
 
@@ -453,13 +529,15 @@ input {
 /* FEATURE SECTIONS */
 
 .feature-carousel {
-    overflow: hidden;
+    overflow-x: clip;
+    overflow-y: visible;
+    padding-bottom: 143px;
 }
 
 .carousel-layout {
     display: grid;
     grid-template-columns: minmax(0, 380px) minmax(0, 728px);
-    align-items: center;
+    align-items: start;
     gap: 16px;
     width: calc(100% - 48px);
     max-width: 1140px;
@@ -478,7 +556,7 @@ input {
 .carousel-tab {
     display: block;
     width: 100%;
-    padding: 16px 16px 16px 24px;
+    padding: 16px 16px 16px 19px;
     border: 0;
     border-left: 5px solid transparent;
     border-radius: 5px;
@@ -492,7 +570,7 @@ input {
 
 .carousel-tab > span:first-child {
     display: block;
-    margin-bottom: 4px;
+    margin-bottom: 8px;
     font-family: "Charlie Display", Arial, Helvetica, sans-serif;
     font-size: 20px;
     line-height: 24px;
@@ -549,6 +627,7 @@ input {
 
 .carousel-dots {
     position: absolute;
+    z-index: 1;
     top: -32px;
     right: 0;
     display: flex;
@@ -564,6 +643,11 @@ input {
     border-radius: 50%;
     background: #091e42;
     cursor: pointer;
+    transition: transform 150ms ease;
+}
+
+.carousel-dot:hover {
+    transform: scale(1.2);
 }
 
 /* MESSAGE SECTION */
@@ -571,7 +655,7 @@ input {
 .blue-section {
     background: #0065ff;
     color: white;
-    padding: 75px 8%;
+    padding: 75px 8% 0;
     text-align: center;
 }
 
@@ -594,6 +678,34 @@ input {
     gap: 32px;
     max-width: 1140px;
     margin: 0 auto;
+}
+
+.message-followup {
+    overflow-x: clip;
+    padding: 35px 8% 75px;
+}
+
+.message-followup .message-content {
+    max-width: 1140px;
+}
+
+.message-card-wrap {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    isolation: isolate;
+}
+
+.message-card-wrap::before {
+    position: absolute;
+    z-index: -1;
+    top: -35px;
+    left: 50%;
+    width: 100vw;
+    height: calc(50% + 95px);
+    background: #0065ff;
+    content: "";
+    transform: translateX(-50%);
 }
 
 .message-feature-card {
@@ -702,7 +814,7 @@ input {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
-    min-height: 300px;
+    min-height: 450px;
     padding: 24px;
     background: #fafbfc;
     border-radius: 8px;
@@ -843,7 +955,7 @@ input {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 300px;
+    min-height: 450px;
     padding: 28px;
     background: white;
 }
@@ -961,7 +1073,7 @@ footer {
 
 .footer-main,
 .footer-bottom {
-    max-width: 1108px;
+    max-width: 1320px;
     margin: 0 auto;
 }
 
@@ -1004,18 +1116,9 @@ footer {
     line-height: 32px;
 }
 
-.footer-logo-name .logo-mark {
+.footer-logo-name .trello-logo-icon {
     width: 18px;
     height: 18px;
-    grid-template-columns: 6px 6px;
-    gap: 2px;
-    padding: 2px;
-    background: white;
-}
-
-.footer-logo-name .logo-mark i {
-    height: 14px;
-    background: #172b4d;
 }
 
 .footer-login {
@@ -1178,14 +1281,42 @@ footer {
         flex-wrap: wrap;
     }
 
+    .announcement {
+        height: auto;
+        min-height: 48px;
+        padding: 12px 16px;
+        text-align: center;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
     .hero {
-        flex-direction: column;
+        height: auto;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        padding: 48px 24px;
         text-align: center;
     }
 
-    .hero-content,
     .hero-image {
         width: 100%;
+        max-width: 560px;
+        height: auto;
+        margin: 0 auto;
+        padding: 0;
+        justify-content: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 560px;
+        height: auto;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .hero-image video {
+        max-height: none;
     }
 
     .signup-form {
@@ -1199,7 +1330,13 @@ footer {
     }
 
     .intro {
+        padding-top: 24px;
         padding-bottom: 28px;
+    }
+
+    .intro h2 {
+        line-height: 17px;
+        margin-bottom: 8px;
     }
 
     .carousel-tabs {
@@ -1245,7 +1382,11 @@ footer {
     }
 
     .blue-section {
-        padding: 60px 24px;
+        padding: 60px 24px 0;
+    }
+
+    .message-followup {
+        padding: 35px 24px 60px;
     }
 
     .blue-section h2 {
@@ -1284,10 +1425,21 @@ footer {
 
     .testimonial,
     .stat-card {
-        min-height: 220px;
+        min-height: 280px;
         padding: 24px;
     }
 
+}
+
+@media screen and (min-width: 851px) and (max-width: 1320px) {
+    .hero {
+        grid-template-columns: minmax(0, 570fr) minmax(0, 665fr);
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
 }
 
 @media screen and (max-width: 550px) {

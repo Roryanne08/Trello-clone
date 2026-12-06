@@ -12,7 +12,7 @@
 <!-- NAVIGATION BAR -->
 <header id="top">
     <nav class="navbar">
-        <a class="logo" href="./index.html#top" aria-label="Trello home"><span class="logo-mark" aria-hidden="true"><i></i><i></i></span><span>Trello</span></a>
+        <a class="logo" href="./index.html#top" aria-label="Atlassian Trello home"><span class="trello-wordmark-icon" aria-hidden="true"></span><span class="logo-wordmark"><span class="logo-atlassian">ATLASSIAN</span><span class="logo-name">Trello</span></span></a>
 
         <ul class="nav-links">
             <li class="nav-item has-dropdown">
@@ -74,7 +74,7 @@
     <div class="hero-content">
         <h1>Capture, organize, and tackle your to-dos from anywhere.</h1>
         <p>
-            Escape the clutter and chaos—keep your productivity with
+            Escape the clutter and chaos—unleash your productivity with
             Trello. Organize your work, manage tasks and collaborate
             with your team.
         </p>
@@ -88,11 +88,18 @@
             By entering my email, I acknowledge the
             <a href="#">Atlassian Privacy Policy</a>
         </p>
+        <a class="watch-video" href="#hero-video">
+            <span>Watch video</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10.5"></circle>
+                <path d="M10 7.8v8.4l6.5-4.2z"></path>
+            </svg>
+        </a>
     </div>
 
     <div class="hero-image">
-        <video autoplay muted loop playsinline>
-            <source src="https://videos.ctfassets.net/rz1oowkt5gyp/4AJBdHGUKUIDo7Po3f2kWJ/3923727607407f50f70ccf34ab3e9d90/updatedhero-mobile-final.mp4" type="video/mp4">
+        <video id="hero-video" autoplay muted loop playsinline>
+            <source src="https://videos.ctfassets.net/rz1oowkt5gyp/1KqHzNK6G6jMZOeRtu05V9/f265476396d86dd71636c90d6004051d/trello-hero-no-teams-2052x2208_20_1_.mp4" type="video/mp4">
         </video>
     </div>
 </section>
@@ -127,10 +134,10 @@
             </button>
         </div>
         <div class="carousel-art">
-            <div class="carousel-dots" role="group" aria-label="Choose a feature">
-                <button class="carousel-dot active" type="button" aria-label="Show Inbox" aria-current="true"></button>
-                <button class="carousel-dot" type="button" aria-label="Show Boards" aria-current="false"></button>
-                <button class="carousel-dot" type="button" aria-label="Show Planner" aria-current="false"></button>
+            <div class="carousel-dots" role="group" aria-label="Choose a carousel slide">
+                <button class="carousel-dot active" type="button" aria-label="Show Inbox slide" aria-current="true"></button>
+                <button class="carousel-dot" type="button" aria-label="Show Boards slide" aria-current="false"></button>
+                <button class="carousel-dot" type="button" aria-label="Show Planner slide" aria-current="false"></button>
             </div>
             <div class="carousel-window">
                 <div class="carousel-track">
@@ -164,14 +171,20 @@
                 <p>Easily turn your emails into to-dos! Just forward them to your Trello Inbox, and they’ll be transformed by AI into organized to-dos with all the links you need.</p>
             </div>
         </article>
+    </div>
+</section>
 
-        <article class="message-feature-card reverse-message-card">
-            <div class="message-feature-copy">
-                <span class="message-feature-label"><span class="message-feature-icon chat-icon" aria-hidden="true">▦</span> MESSAGE APP SORCERY</span>
-                <p>Need to follow up on a message from Slack or Google Chat? Send it directly to your Trello board! Your favorite app interface lets you save messages that appear in your Trello Inbox with AI-generated summaries and links.</p>
-            </div>
-            <img src="https://images.ctfassets.net/rz1oowkt5gyp/7Fk74Aq7bBWuJcf5ZTvYTX/3f6439459f8e7eecd46d3891f8783fe2/Slack_Google_Chat_to_Inbox__2x.png?w=1110&amp;fm=webp" alt="A team chat message turned into a Trello Inbox task">
-        </article>
+<section class="message-followup" aria-label="Message app sorcery">
+    <div class="message-content">
+        <div class="message-card-wrap">
+            <article class="message-feature-card reverse-message-card">
+                <div class="message-feature-copy">
+                    <span class="message-feature-label"><span class="message-feature-icon chat-icon" aria-hidden="true">▦</span> MESSAGE APP SORCERY</span>
+                    <p>Need to follow up on a message from Slack or Google Chat? Send it directly to your Trello board! Your favorite app interface lets you save messages that appear in your Trello Inbox with AI-generated summaries and links.</p>
+                </div>
+                <img src="https://images.ctfassets.net/rz1oowkt5gyp/7Fk74Aq7bBWuJcf5ZTvYTX/3f6439459f8e7eecd46d3891f8783fe2/Slack_Google_Chat_to_Inbox__2x.png?w=1110&amp;fm=webp" alt="A team chat message turned into a Trello Inbox task">
+            </article>
+        </div>
     </div>
 </section>
 
@@ -314,7 +327,7 @@
         <div class="footer-brand">
             <a class="footer-logo" href="#top" aria-label="Trello home">
                 <span class="footer-atlassian">ATLASSIAN</span>
-                <span class="footer-logo-name"><span class="logo-mark" aria-hidden="true"><i></i><i></i></span>Trello</span>
+                <span class="footer-logo-name"><img class="trello-logo-icon" src="./Trello-main.png" alt="">Trello</span>
             </a>
             <a class="footer-login" href="#login">Log In</a>
         </div>
